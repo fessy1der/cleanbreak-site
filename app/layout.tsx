@@ -39,7 +39,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="container">
             <span>© 2026 CleanBreak</span>
             <span>
-              <Link href="/privacy">Privacy Policy</Link> · <Link href="/support">Support</Link>
+              <Link href="/privacy">Privacy Policy</Link> · <Link href="/terms">Terms</Link> · <Link href="/support">Support</Link>
             </span>
             <span className="fine">Made for the days you keep.</span>
           </div>
